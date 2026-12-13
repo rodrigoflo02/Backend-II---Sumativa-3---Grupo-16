@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "BackendpetsaludApplication",
+            "request": "launch",
+            "mainClass": "com.petsalud.backendpetsalud.BackendpetsaludApplication",
+            "projectName": "com.petsalud-backendpetsalud"
+        },
+        {
+            "type": "java",
+            "name": "PETSALUD (H2 local)",
+            "request": "launch",
+            "mainClass": "com.petsalud.backendpetsalud.BackendpetsaludApplication",
+            "projectName": "backendpetsalud",
+            "env": {
+                "SPRING_PROFILES_ACTIVE": "h2"
+            }
+        }
+    ]
+}
